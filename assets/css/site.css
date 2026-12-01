@@ -181,18 +181,17 @@ html.promo-open,body.promo-open{overflow:hidden}
  .hero-introline .eyebrow{margin-bottom:6px}
  .hero-introline h1{margin:0}
 }
-.bw-banner{display:flex;align-items:center;gap:12px 16px;background:#0c0e0f;color:#f0f1ef;border-bottom:3px solid var(--orange);padding:8px 16px 8px 18px}
-.bw-banner p{margin:0;flex:1;font-size:14px;font-weight:800;line-height:1.35;letter-spacing:.2px}
-.bw-banner .bw-until{color:var(--orange);white-space:nowrap}
-.bw-banner .cta{flex:0 0 auto;min-height:40px;padding:8px 14px;font-size:12px;box-shadow:none}
-.bw-close{flex:0 0 auto;width:44px;height:44px;border:1px solid #858d93;background:#1b1e20;color:#f0f1ef;font-size:26px;line-height:1}
-.bw-banner[hidden],.bw-offer[hidden]{display:none !important}
-.bw-offer .plan h3{font-size:26px;letter-spacing:-.5px}
-.bw-offer .cta{margin-top:8px}
-@media(max-width:650px){
-.bw-banner{flex-wrap:wrap;align-items:flex-start;padding:8px 52px 10px 14px;position:relative}
-.bw-banner p{flex:1 1 100%}
-.bw-banner .bw-until{white-space:normal}
-.bw-banner .cta{width:auto}
-.bw-close{position:absolute;top:4px;right:6px}
-}
+.hero-jobline{margin:0 0 8px;font-size:clamp(18px,2.2vw,26px);font-weight:800;letter-spacing:-.3px;color:#f0f1ef}
+.coach-highlights{display:grid;grid-template-columns:1fr;gap:10px;margin:0 0 22px}
+.coach-highlights p{margin:0;padding:14px 16px;border:1px solid #6b747a;border-top:3px solid var(--orange);background:#1b1e20;font-size:15px}
+.plan-highlight{margin:0 0 12px;color:#f5b06b;font-weight:800;font-size:14px}
+.januar-offer{position:relative;margin:0 0 28px;padding:22px 18px 18px;overflow:hidden;background:radial-gradient(120% 90% at 100% 0%,#3a2a18 0%,transparent 48%),linear-gradient(165deg,#2a2e32,#101214 58%,#1a140f);border:1px solid #5c4a34;border-top:3px solid #ff982f}
+.januar-offer::before{content:"";position:absolute;inset:0;background:url('../img/industrial-texture.svg') repeat;opacity:.22;pointer-events:none}
+.januar-offer>*{position:relative;z-index:1}
+.januar-kicker{margin:0 0 8px;color:#ffb15a;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}
+.januar-offer h2{margin:0 0 12px;color:#ffb15a;text-transform:uppercase;font-weight:850;letter-spacing:.03em;line-height:1.02;font-size:clamp(30px,5.2vw,58px);background:linear-gradient(105deg,#ffd7a8 0%,#ff982f 46%,#d86a14 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.januar-offer p{max-width:720px}
+.januar-seats{font-size:clamp(20px,2.4vw,28px);font-weight:850;letter-spacing:-.4px;color:#f0f1ef}
+.januar-actions{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:8px}
+.januar-actions .cta{width:100%}
+@media(min-width:700px){.coach-highlights{grid-template-columns:1fr 1fr}.januar-actions .cta{width:auto}}
