@@ -194,7 +194,10 @@ html.promo-open,body.promo-open{overflow:hidden}
 .januar-kicker{margin:0 0 8px;color:#ffb15a;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}
 .januar-offer h2{margin:0 0 12px;color:#ffb15a;text-transform:uppercase;font-weight:850;letter-spacing:.03em;line-height:1.02;font-size:clamp(30px,5.2vw,54px);background:linear-gradient(105deg,#ffe0bc 0%,#ff982f 48%,#d86a14 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .januar-offer p{max-width:720px}
+.januar-list{list-style:none;padding:0;margin:10px 0 14px;display:grid;grid-template-columns:1fr;gap:7px 22px}
+.januar-list li{margin:0;padding-left:22px;position:relative;color:#f0f1ef;font-size:15px;line-height:1.35}
+.januar-list li::before{content:"✓";position:absolute;left:0;top:0;color:#ff982f;font-weight:800}
 .januar-seats{font-size:clamp(20px,2.4vw,28px);font-weight:850;letter-spacing:-.4px;color:#f0f1ef}
 .januar-actions{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:8px}
 .januar-actions .cta{width:100%}
-@media(min-width:800px){.januar-offer{grid-template-columns:240px 1fr;align-items:center;padding:18px 20px}.januar-photo img{height:340px}.coach-highlights{grid-template-columns:1fr 1fr}.januar-actions .cta{width:auto}}
+@media(min-width:800px){.januar-offer{grid-template-columns:240px 1fr;align-items:center;padding:18px 20px}.januar-photo img{height:420px}.januar-list{grid-template-columns:1fr 1fr}.coach-highlights{grid-template-columns:1fr 1fr}.januar-actions .cta{width:auto}}
