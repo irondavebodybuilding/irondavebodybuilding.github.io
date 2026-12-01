@@ -185,19 +185,19 @@ html.promo-open,body.promo-open{overflow:hidden}
 .coach-highlights{display:grid;grid-template-columns:1fr;gap:10px;margin:0 0 22px}
 .coach-highlights p{margin:0;padding:14px 16px;border:1px solid #6b747a;border-top:3px solid var(--orange);background:#1b1e20;font-size:15px}
 .plan-highlight{margin:0 0 12px;color:#f5b06b;font-weight:800;font-size:14px}
-.januar-offer{position:relative;display:grid;grid-template-columns:1fr;gap:14px;margin:0 0 28px;padding:16px;overflow:hidden;background:linear-gradient(#121416,#121416) padding-box,linear-gradient(135deg,#ffd7a8,#ff982f 42%,#c45a10 72%,#ffb15a) border-box;border:2px solid transparent;box-shadow:inset 0 1px 0 #ffffff2e}
+.januar-offer{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:14px;margin:0 0 28px;padding:16px;max-width:100%;min-width:0;overflow:hidden;background:linear-gradient(#121416,#121416) padding-box,linear-gradient(135deg,#ffd7a8,#ff982f 42%,#c45a10 72%,#ffb15a) border-box;border:2px solid transparent;box-shadow:inset 0 1px 0 #ffffff2e}
 .januar-offer::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#ffffff14 0 1px,transparent 1px 4px),repeating-linear-gradient(#ffffff0a 0 1px,transparent 1px 8px),url('../img/industrial-texture.svg') repeat;opacity:.55;pointer-events:none}
 .januar-offer::after{content:"";position:absolute;left:0;right:0;top:0;height:42%;background:linear-gradient(180deg,#ffffff1c,transparent);pointer-events:none}
-.januar-offer>*{position:relative;z-index:1}
-.januar-photo{margin:0}
-.januar-photo img{display:block;width:100%;height:240px;object-fit:cover;object-position:center 16%;background:#0c0e0f;border:1px solid #ff982f99}
+.januar-offer>*{position:relative;z-index:1;min-width:0;max-width:100%}
+.januar-photo{margin:0;min-width:0;max-width:100%}
+.januar-photo img{display:block;width:100%;max-width:100%;height:220px;object-fit:cover;object-position:center 16%;background:#0c0e0f;border:1px solid #ff982f99}
 .januar-kicker{margin:0 0 8px;color:#ffb15a;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase}
-.januar-offer h2{margin:0 0 12px;color:#ffb15a;text-transform:uppercase;font-weight:850;letter-spacing:.03em;line-height:1.02;font-size:clamp(30px,5.2vw,54px);background:linear-gradient(105deg,#ffe0bc 0%,#ff982f 48%,#d86a14 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.januar-offer h2{margin:0 0 12px;max-width:100%;color:#ffb15a;text-transform:uppercase;font-weight:850;letter-spacing:0;line-height:1.05;font-size:clamp(22px,6.4vw,54px);hyphens:manual;overflow-wrap:break-word;background:linear-gradient(105deg,#ffe0bc 0%,#ff982f 48%,#d86a14 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .januar-offer p{max-width:720px}
 .januar-list{list-style:none;padding:0;margin:10px 0 14px;display:grid;grid-template-columns:1fr;gap:7px 22px}
 .januar-list li{margin:0;padding-left:22px;position:relative;color:#f0f1ef;font-size:15px;line-height:1.35}
 .januar-list li::before{content:"✓";position:absolute;left:0;top:0;color:#ff982f;font-weight:800}
 .januar-seats{font-size:clamp(20px,2.4vw,28px);font-weight:850;letter-spacing:-.4px;color:#f0f1ef}
-.januar-actions{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:8px}
-.januar-actions .cta{width:100%}
+.januar-actions{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:8px;min-width:0;max-width:100%}
+.januar-actions .cta{width:100%;max-width:100%;min-width:0;box-sizing:border-box;white-space:normal}
 @media(min-width:800px){.januar-offer{grid-template-columns:240px 1fr;align-items:center;padding:18px 20px}.januar-photo img{height:420px}.januar-list{grid-template-columns:1fr 1fr}.coach-highlights{grid-template-columns:1fr 1fr}.januar-actions .cta{width:auto}}
