@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c0d0f">
+<title>Peptid-Guide · Iron Dave</title>
+<meta name="description" content="Peptid-Guide von Iron Dave: Herkunft, Studienlage, Risiken und Rechtslage. Aufklärung ohne Dosierungen und ohne Anwendungsschemata. Keine medizinische Beratung.">
+<link rel="canonical" href="https://www.irondavebodybuilding.de/peptid-guide">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="IRON DAVE BODYBUILDING">
+<meta property="og:title" content="Peptid-Guide · Iron Dave">
+<meta property="og:description" content="Herkunft, Studienlage, Risiken und Rechtslage. Aufklärung ohne Dosierungen und ohne Anwendungsschemata.">
+<meta property="og:url" content="https://www.irondavebodybuilding.de/peptid-guide">
+<meta property="og:image" content="https://www.irondavebodybuilding.de/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #0c0d0f;
+    --card: #16191e;
+    --line: #2e343c;
+    --text: #f4f0e8;
+    --muted: #b9b3a8;
+    --orange: #ff7a1a;
+    --gold: #ffd27a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: Inter, "Segoe UI", sans-serif;
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.5;
+  }
+  header.top {
+    position: sticky; top: 0; z-index: 2;
+    background: rgba(12,13,15,.92);
+    border-bottom: 1px solid var(--line);
+    backdrop-filter: blur(8px);
+  }
+  .bar {
+    max-width: 920px; margin: 0 auto;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 12px; padding: 10px 18px;
+  }
+  .bar a { color: var(--gold); text-decoration: none; font-size: 14px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
+  .brand img { width: 36px; height: 36px; border-radius: 50%; }
+  main { max-width: 920px; margin: 0 auto; padding: 22px 18px 64px; }
+  .notice {
+    border: 1px solid #7a4a1a;
+    background: #24180e;
+    color: #ffd7a8;
+    border-radius: 14px;
+    padding: 14px 16px;
+    font-size: 14px;
+  }
+  h1 { font-size: 40px; line-height: 1.05; margin: 22px 0 8px; letter-spacing: .02em; }
+  .lead { color: var(--muted); font-size: 17px; max-width: 62ch; }
+  h2 { font-size: 22px; margin: 36px 0 12px; }
+  .levels { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .level {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 12px;
+    min-height: 92px;
+  }
+  .level b { display: block; color: var(--orange); font-size: 13px; margin-bottom: 6px; }
+  .level span { color: var(--muted); font-size: 13px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  article.card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 16px;
+  }
+  article.card h3 { margin: 0 0 6px; font-size: 18px; }
+  .tag { color: var(--orange); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+  ul.bits { margin: 10px 0 0; padding-left: 18px; color: var(--muted); }
+  .call {
+    margin-top: 28px;
+    border-radius: 16px;
+    padding: 18px;
+    background: linear-gradient(180deg, #22180f, #16191e);
+    border: 1px solid #6a4520;
+  }
+  .call a.cta {
+    display: inline-block;
+    margin-top: 10px;
+    background: linear-gradient(90deg, #ff6a00, #ffac4e);
+    color: #1a1008;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 999px;
+    padding: 12px 16px;
+  }
+  footer { color: var(--muted); font-size: 13px; margin-top: 36px; }
+  footer a { color: var(--gold); }
+  @media (max-width: 720px) {
+    h1 { font-size: 32px; }
+    .levels, .grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 460px) {
+    .levels, .grid { grid-template-columns: 1fr; }
+  }
+
+  .adbox {
+    margin-top: 28px;
+    border-radius: 16px;
+    padding: 18px;
+    background: #1a140f;
+    border: 1px solid #8a5420;
+  }
+  .adbox h2 { margin: 8px 0; }
+  .adtag {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: .12em;
+    font-weight: 700;
+    color: #1a1008;
+    background: #ffb14a;
+    border-radius: 999px;
+    padding: 2px 8px;
+  }
+  .adbox .small { color: var(--muted); font-size: 13px; }
+  .adbox a.cta {
+    display: inline-block;
+    margin-top: 8px;
+    background: linear-gradient(90deg, #ff6a00, #ffac4e);
+    color: #1a1008;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 999px;
+    padding: 12px 16px;
+  }
+
+</style>
+</head>
+<body>
+  <header class="top">
+    <div class="bar">
+      <div class="brand"><img src="assets/img/linktree-logo.webp" alt="Logo Iron Dave – Malochen Eisen Disziplin"><span>IRON DAVE</span></div>
+      <a href="links.html">← Alle Links</a>
+    </div>
+  </header>
+  <main>
+    <p class="notice">Keine Dosierungen, keine Anwendungsschemata. Unten steht ein als Werbung gekennzeichneter Hinweis zu Evo Peptide.</p>
+
+    <h1>Peptid-Guide</h1>
+    <p class="lead">Was ist dran an den Stoffen, über die in der Szene geredet wird? Herkunft, Studienlage, Risiken und Rechtslage. Sachlich, ohne Anwendungsanleitung.</p>
+
+    <h2>So liest du diesen Guide</h2>
+    <div class="levels">
+      <div class="level"><b>Zelle und Tier</b><span>Was im Labor oder am Tier gezeigt wurde.</span></div>
+      <div class="level"><b>Mensch</b><span>Was an Menschen untersucht ist, und was nicht.</span></div>
+      <div class="level"><b>Kraftsport</b><span>Ob das für Training und Alltag etwas hergibt.</span></div>
+      <div class="level"><b>Offen</b><span>Wo die Daten fehlen oder widersprüchlich sind.</span></div>
+    </div>
+
+    <h2>Kapitel, wie im freigegebenen Buch</h2>
+    <div class="grid">
+      <article class="card">
+        <div class="tag">Teil I · Grundlagen</div>
+        <h3>Was Peptide sind</h3>
+        <ul class="bits"><li>Begriff und Abgrenzung</li><li>Research-Chemical-Problem</li><li>Reinheit, Fälschungen, Rechtslage</li></ul>
+      </article>
+      <article class="card">
+        <div class="tag">Teil II · GH-Achse</div>
+        <h3>Sekretagoge und Verwandte</h3>
+        <ul class="bits"><li>GHRP-2, GHRP-6, Ipamorelin, Hexarelin</li><li>CJC-1295, Sermorelin, Tesamorelin, MK-677</li><li>IGF-1 LR3, PEG-MGF, Follistatin</li></ul>
+      </article>
+      <article class="card">
+        <div class="tag">Teil III · Regeneration</div>
+        <h3>Verletzung und Heilung</h3>
+        <ul class="bits"><li>BPC-157, TB-500</li><li>KPV, LL-37</li><li>Studienlage Mensch gegen Tier</li></ul>
+      </article>
+      <article class="card">
+        <div class="tag">Teil IV · Stoffwechsel</div>
+        <h3>Fettabbau</h3>
+        <ul class="bits"><li>Semaglutid, Liraglutid, Tirzepatid, Retatrutid</li><li>Cagrilintid</li><li>HGH-Fragment, AOD-9604</li></ul>
+      </article>
+      <article class="card">
+        <div class="tag">Teil V · Hormonachse</div>
+        <h3>Achse und Rückmeldung</h3>
+        <ul class="bits"><li>hCG, Gonadorelin, Kisspeptin</li></ul>
+      </article>
+      <article class="card">
+        <div class="tag">Teil VI · Bräune und Libido</div>
+        <h3>Pigment und Libido</h3>
+        <ul class="bits"><li>Melanotan II, PT-141</li></ul>
+      </article>
+      <article class="card">
+        <div class="tag">Teil VII · Longevity</div>
+        <h3>Alterung und Zellschutz</h3>
+        <ul class="bits"><li>Epitalon, MOTS-c, SS-31</li><li>Humanin, FOXO4-DRI, GHK-Cu</li><li>Thymosin Alpha-1</li></ul>
+      </article>
+      <article class="card">
+        <div class="tag">Teil VIII · Gehirn und Schlaf</div>
+        <h3>Schlaf und Nervensystem</h3>
+        <ul class="bits"><li>Selank, Semax, DSIP, Dihexa</li></ul>
+      </article>
+      <article class="card">
+        <div class="tag">Teil IX · Kontrolle</div>
+        <h3>Blutbild und Arztgespräch</h3>
+        <ul class="bits"><li>Welche Werte kontrolliert gehören</li><li>Warnzeichen</li><li>Fragen für den Arzt</li></ul>
+      </article>
+    </div>
+
+
+    <section class="adbox">
+      <span class="adtag">WERBUNG</span>
+      <h2>Evo Peptide</h2>
+      <p>Mein Partner. Mit dem Code <strong>IRON10</strong> bekommst du Rabatt auf deine Bestellung.</p>
+      <p class="small">Die Verlinkung zu Evo Peptide ist Werbung im Rahmen einer Kooperation. Wenn du den Code verwendest, kann ich eine Provision erhalten.</p>
+      <a class="cta" href="https://evo-peptide.com/" target="_blank" rel="sponsored noopener noreferrer">Zu Evo Peptide</a>
+    </section>
+
+    <section class="call">
+      <strong>EIGENWERBUNG</strong>
+      <p>Kostenloses Erstgespräch per WhatsApp oder E-Mail. Fragen zu Peptiden beantworte ich nur allgemein: keine Dosierungen, keine Anwendungsschemata und keine Empfehlung, irgendeinen dieser Stoffe zu nehmen.</p>
+      <a class="cta" href="https://www.irondavebodybuilding.de/kontakt.html#termin">Zum Erstgespräch</a>
+    </section>
+
+    <footer>
+      Keine medizinische Beratung – ersetzt keinen Arztbesuch. Nur Aufklärung/Erfahrungswerte.<br>
+      Iron Dave · IRON DAVE BODYBUILDING ·
+      <a href="https://mein.online-impressum.de/iron-dave-bodybuilding/#impressum">Impressum</a> ·
+      <a href="https://www.irondavebodybuilding.de/datenschutz.html">Datenschutz</a>
+    </footer>
+  </main>
+</body>
+</html>
