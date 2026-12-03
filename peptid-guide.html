@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0c0d0f">
 <title>Peptid-Guide · Iron Dave</title>
-<meta name="description" content="Peptid-Guide von Iron Dave: Herkunft, Studienlage, Risiken und Rechtslage. Aufklärung ohne Dosierungen und ohne Anwendungsschemata. Keine medizinische Beratung.">
+<meta name="description" content="Peptid-Guide von Iron Dave: Herkunft, Studienlage, Risiken und Rechtslage zu jedem Stoff. Aufklärung ohne Dosierungen und ohne Anwendungsschemata. Keine medizinische Beratung.">
 <link rel="canonical" href="https://www.irondavebodybuilding.de/peptid-guide">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
 <meta property="og:site_name" content="IRON DAVE BODYBUILDING">
 <meta property="og:title" content="Peptid-Guide · Iron Dave">
-<meta property="og:description" content="Herkunft, Studienlage, Risiken und Rechtslage. Aufklärung ohne Dosierungen und ohne Anwendungsschemata.">
+<meta property="og:description" content="Peptid-Guide von Iron Dave: Herkunft, Studienlage, Risiken und Rechtslage zu jedem Stoff. Aufklärung ohne Dosierungen und ohne Anwendungsschemata. Keine medizinische Beratung.">
 <meta property="og:url" content="https://www.irondavebodybuilding.de/peptid-guide">
 <meta property="og:image" content="https://www.irondavebodybuilding.de/assets/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,126 +21,77 @@
 <link rel="icon" href="assets/img/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <style>
-  :root {
-    --bg: #0c0d0f;
-    --card: #16191e;
-    --line: #2e343c;
-    --text: #f4f0e8;
-    --muted: #b9b3a8;
-    --orange: #ff7a1a;
-    --gold: #ffd27a;
-  }
+  :root { --bg:#0c0d0f; --card:#16191e; --line:#2e343c; --text:#f4f0e8; --muted:#b9b3a8; --orange:#ff7a1a; --gold:#ffd27a; }
   * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: Inter, "Segoe UI", sans-serif;
-    color: var(--text);
-    background: var(--bg);
-    line-height: 1.5;
-  }
-  header.top {
-    position: sticky; top: 0; z-index: 2;
-    background: rgba(12,13,15,.92);
-    border-bottom: 1px solid var(--line);
-    backdrop-filter: blur(8px);
-  }
-  .bar {
-    max-width: 920px; margin: 0 auto;
-    display: flex; align-items: center; justify-content: space-between;
-    gap: 12px; padding: 10px 18px;
-  }
-  .bar a { color: var(--gold); text-decoration: none; font-size: 14px; }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; }
-  .brand img { width: 36px; height: 36px; border-radius: 50%; }
-  main { max-width: 920px; margin: 0 auto; padding: 22px 18px 64px; }
-  .notice {
-    border: 1px solid #7a4a1a;
-    background: #24180e;
-    color: #ffd7a8;
-    border-radius: 14px;
-    padding: 14px 16px;
-    font-size: 14px;
-  }
-  h1 { font-size: 40px; line-height: 1.05; margin: 22px 0 8px; letter-spacing: .02em; }
-  .lead { color: var(--muted); font-size: 17px; max-width: 62ch; }
-  h2 { font-size: 22px; margin: 36px 0 12px; }
-  .levels { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
-  .level {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 14px;
-    padding: 12px;
-    min-height: 92px;
-  }
-  .level b { display: block; color: var(--orange); font-size: 13px; margin-bottom: 6px; }
-  .level span { color: var(--muted); font-size: 13px; }
-  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  article.card {
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 16px;
-  }
-  article.card h3 { margin: 0 0 6px; font-size: 18px; }
-  .tag { color: var(--orange); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
-  ul.bits { margin: 10px 0 0; padding-left: 18px; color: var(--muted); }
-  .call {
-    margin-top: 28px;
-    border-radius: 16px;
-    padding: 18px;
-    background: linear-gradient(180deg, #22180f, #16191e);
-    border: 1px solid #6a4520;
-  }
-  .call a.cta {
-    display: inline-block;
-    margin-top: 10px;
-    background: linear-gradient(90deg, #ff6a00, #ffac4e);
-    color: #1a1008;
-    text-decoration: none;
-    font-weight: 700;
-    border-radius: 999px;
-    padding: 12px 16px;
-  }
-  footer { color: var(--muted); font-size: 13px; margin-top: 36px; }
-  footer a { color: var(--gold); }
-  @media (max-width: 720px) {
-    h1 { font-size: 32px; }
-    .levels, .grid { grid-template-columns: 1fr 1fr; }
-  }
-  @media (max-width: 460px) {
-    .levels, .grid { grid-template-columns: 1fr; }
-  }
-
-  .adbox {
-    margin-top: 28px;
-    border-radius: 16px;
-    padding: 18px;
-    background: #1a140f;
-    border: 1px solid #8a5420;
-  }
-  .adbox h2 { margin: 8px 0; }
-  .adtag {
-    display: inline-block;
-    font-size: 11px;
-    letter-spacing: .12em;
-    font-weight: 700;
-    color: #1a1008;
-    background: #ffb14a;
-    border-radius: 999px;
-    padding: 2px 8px;
-  }
-  .adbox .small { color: var(--muted); font-size: 13px; }
-  .adbox a.cta {
-    display: inline-block;
-    margin-top: 8px;
-    background: linear-gradient(90deg, #ff6a00, #ffac4e);
-    color: #1a1008;
-    text-decoration: none;
-    font-weight: 700;
-    border-radius: 999px;
-    padding: 12px 16px;
-  }
-
+  body { margin:0; font-family: Inter, "Segoe UI", sans-serif; color:var(--text); background:var(--bg); line-height:1.5; overflow-wrap:break-word; }
+  header.top { position:sticky; top:0; z-index:2; background:rgba(12,13,15,.92); border-bottom:1px solid var(--line); backdrop-filter:blur(8px); }
+  .bar { max-width:920px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 18px; }
+  .bar a { color:var(--gold); text-decoration:none; font-size:14px; }
+  .bar a.back { padding:10px 0 10px 10px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; }
+  .brand img { width:36px; height:36px; border-radius:50%; }
+  main { max-width:920px; margin:0 auto; padding:22px 18px 64px; }
+  .notice { border:1px solid #7a4a1a; background:#24180e; color:#ffd7a8; border-radius:14px; padding:14px 16px; font-size:14px; margin:0; }
+  h1 { font-size:40px; line-height:1.05; margin:22px 0 8px; letter-spacing:.02em; }
+  .lead { color:var(--muted); font-size:17px; max-width:62ch; }
+  h2 { font-size:22px; margin:36px 0 12px; }
+  h3 { font-size:18px; }
+  .levels { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+  .level { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px; min-height:92px; }
+  .level b { display:block; color:var(--orange); font-size:13px; margin-bottom:6px; }
+  .level span { color:var(--muted); font-size:13px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; align-items:start; }
+  article.card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px; }
+  article.card h3 { margin:0 0 10px; font-size:18px; }
+  article.card h3 a { color:var(--text); text-decoration:none; }
+  .tag { color:var(--orange); font-size:12px; letter-spacing:.08em; text-transform:uppercase; }
+  .tag a { color:var(--orange); text-decoration:none; }
+  .pills { display:grid; gap:8px; margin:0; padding:0; list-style:none; }
+  a.pill { display:flex; align-items:center; justify-content:space-between; gap:10px; min-height:48px; padding:10px 14px; background:#1f242b; border:1px solid #3a424d; border-radius:12px; color:var(--text); text-decoration:none; font-weight:600; font-size:16px; }
+  a.pill::after { content:"\203A"; color:var(--orange); font-size:24px; line-height:1; flex:none; }
+  a.pill:hover, a.pill:focus-visible { border-color:var(--orange); background:#262c34; outline:none; }
+  a.pill small { display:block; color:var(--muted); font-weight:400; font-size:12px; }
+  a.pill.new { border-color:#8a5420; }
+  .az { display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0; list-style:none; }
+  a.chip { display:inline-flex; align-items:center; min-height:44px; padding:8px 14px; border:1px solid #3a424d; border-radius:999px; background:#1f242b; color:var(--text); text-decoration:none; font-size:15px; }
+  a.chip:hover, a.chip:focus-visible { border-color:var(--orange); outline:none; }
+  .call { margin-top:28px; border-radius:16px; padding:18px; background:linear-gradient(180deg,#22180f,#16191e); border:1px solid #6a4520; }
+  .call a.cta, .adbox a.cta, a.cta { display:inline-block; margin-top:10px; background:linear-gradient(90deg,#ff6a00,#ffac4e); color:#1a1008; text-decoration:none; font-weight:700; border-radius:999px; padding:12px 16px; }
+  footer { color:var(--muted); font-size:13px; margin-top:36px; }
+  footer a { color:var(--gold); }
+  .adbox { margin-top:28px; border-radius:16px; padding:18px; background:#1a140f; border:1px solid #8a5420; }
+  .adbox h2 { margin:8px 0; }
+  .adtag { display:inline-block; font-size:11px; letter-spacing:.12em; font-weight:700; color:#1a1008; background:#ffb14a; border-radius:999px; padding:2px 8px; }
+  .adbox .small { color:var(--muted); font-size:13px; }
+  /* Stoffseiten */
+  .crumbs { margin:20px 0 0; font-size:13px; color:var(--muted); }
+  .crumbs a { color:var(--gold); text-decoration:none; }
+  .page-h1 { font-size:34px; margin:8px 0 6px; }
+  .text p, .text li { font-size:16.5px; }
+  .text a { color:var(--gold); }
+  .text h2 { font-size:21px; margin:30px 0 10px; }
+  p.fact { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin:10px 0; }
+  p.fact .lbl { display:block; color:var(--orange); font-size:12px; letter-spacing:.08em; text-transform:uppercase; font-weight:700; margin-bottom:4px; }
+  p.hint { border:1px solid #7a4a1a; background:#24180e; color:#ffd7a8; border-radius:14px; padding:12px 14px; }
+  div.infobox, div.checklist, div.sources { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin:18px 0; }
+  div.infobox { border-color:#6a4520; background:#1d1611; }
+  div.label { color:var(--orange); font-size:12px; letter-spacing:.08em; text-transform:uppercase; font-weight:700; margin-bottom:6px; }
+  div.sources { font-size:13.5px; color:var(--muted); }
+  div.sources li, div.sources p { font-size:13.5px; }
+  .text ul, .text ol { padding-left:22px; }
+  .tablewrap { overflow-x:auto; -webkit-overflow-scrolling:touch; margin:12px 0; }
+  table { border-collapse:collapse; width:100%; font-size:14px; min-width:420px; }
+  th, td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:#1d2127; color:var(--gold); }
+  .stand { color:var(--muted); font-size:13px; margin-top:28px; }
+  .nav2 { display:grid; gap:10px; margin-top:26px; }
+  .nav2 .row { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .nav2 .row.one { grid-template-columns:1fr; }
+  a.pill.prev::after { content:none; }
+  a.pill.prev::before { content:"\2039"; color:var(--orange); font-size:24px; line-height:1; flex:none; }
+  a.pill.ghost { background:transparent; }
+  @media (max-width:720px) { h1 { font-size:32px; } .page-h1 { font-size:28px; } .levels, .grid { grid-template-columns:1fr 1fr; } }
+  @media (max-width:460px) { .grid { grid-template-columns:1fr; } .nav2 .row { grid-template-columns:1fr; } .level { min-height:0; padding:10px; } .level span { font-size:12.5px; } }
 </style>
 </head>
 <body>
@@ -154,7 +105,13 @@
     <p class="notice">Keine Dosierungen, keine Anwendungsschemata. Unten steht ein als Werbung gekennzeichneter Hinweis zu Evo Peptide.</p>
 
     <h1>Peptid-Guide</h1>
-    <p class="lead">Was ist dran an den Stoffen, über die in der Szene geredet wird? Herkunft, Studienlage, Risiken und Rechtslage. Sachlich, ohne Anwendungsanleitung.</p>
+    <p class="lead">Was ist dran an den Stoffen, über die in der Szene geredet wird? Herkunft, Studienlage, Risiken und Rechtslage. Sachlich, ohne Anwendungsanleitung. Tippe einen Stoff an und lies den Abschnitt dazu.</p>
+
+    <ul class="az" style="margin-top:16px">
+      <li><a class="chip" href="peptid-guide/hgh-somatropin.html">HGH / Somatropin</a></li>
+      <li><a class="chip" href="#chapters">Kapitel und Stoffe ↓</a></li>
+      <li><a class="chip" href="#az">Alle Stoffe von A bis Z ↓</a></li>
+    </ul>
 
     <h2>So liest du diesen Guide</h2>
     <div class="levels">
@@ -164,55 +121,77 @@
       <div class="level"><b>Offen</b><span>Wo die Daten fehlen oder widersprüchlich sind.</span></div>
     </div>
 
-    <h2>Kapitel, wie im freigegebenen Buch</h2>
+    <h2 id="chapters">Kapitel und Stoffe, wie im freigegebenen Buch</h2>
     <div class="grid">
       <article class="card">
         <div class="tag">Teil I · Grundlagen</div>
         <h3>Was Peptide sind</h3>
-        <ul class="bits"><li>Begriff und Abgrenzung</li><li>Research-Chemical-Problem</li><li>Reinheit, Fälschungen, Rechtslage</li></ul>
+        <ul class="pills"><li><a class="pill " href="peptid-guide/was-peptide-sind.html"><span>Was Peptide sind<small>Begriff und Abgrenzung</small></span></a></li><li><a class="pill " href="peptid-guide/research-chemical-problem.html"><span>Research-Chemical-Problem<small>Reinheit, Fälschungen, Rechtslage</small></span></a></li></ul>
       </article>
       <article class="card">
         <div class="tag">Teil II · GH-Achse</div>
-        <h3>Sekretagoge und Verwandte</h3>
-        <ul class="bits"><li>GHRP-2, GHRP-6, Ipamorelin, Hexarelin</li><li>CJC-1295, Sermorelin, Tesamorelin, MK-677</li><li>IGF-1 LR3, PEG-MGF, Follistatin</li></ul>
+        <h3>Wachstumshormon selbst</h3>
+        <ul class="pills"><li><a class="pill " href="peptid-guide/hgh-somatropin.html"><span>HGH / Somatropin<small>Das Hormon selbst, nicht die Anreger</small></span></a></li></ul>
+      </article>
+      <article class="card">
+        <div class="tag">Teil II · GH-Achse · Kapitel 3</div>
+        <h3><a href="peptid-guide/gh-releasing-peptide.html">GH-Releasing-Peptide</a></h3>
+        <ul class="pills"><li><a class="pill " href="peptid-guide/ghrp-2.html"><span>GHRP-2</span></a></li><li><a class="pill " href="peptid-guide/ghrp-6.html"><span>GHRP-6</span></a></li><li><a class="pill " href="peptid-guide/ipamorelin.html"><span>Ipamorelin</span></a></li><li><a class="pill " href="peptid-guide/hexarelin.html"><span>Hexarelin</span></a></li></ul>
+      </article>
+      <article class="card">
+        <div class="tag">Teil II · GH-Achse · Kapitel 4</div>
+        <h3><a href="peptid-guide/ghrh-analoga-und-mk-677.html">GHRH-Analoga und MK-677</a></h3>
+        <ul class="pills"><li><a class="pill " href="peptid-guide/cjc-1295-mit-dac.html"><span>CJC-1295 mit DAC</span></a></li><li><a class="pill " href="peptid-guide/cjc-1295-ohne-dac.html"><span>CJC-1295 ohne DAC</span></a></li><li><a class="pill " href="peptid-guide/sermorelin.html"><span>Sermorelin</span></a></li><li><a class="pill " href="peptid-guide/tesamorelin.html"><span>Tesamorelin</span></a></li><li><a class="pill " href="peptid-guide/mk-677.html"><span>MK-677 (Ibutamoren)</span></a></li></ul>
+      </article>
+      <article class="card">
+        <div class="tag">Teil II · GH-Achse · Kapitel 5</div>
+        <h3><a href="peptid-guide/wachstumsfaktoren.html">Wachstumsfaktoren</a></h3>
+        <ul class="pills"><li><a class="pill " href="peptid-guide/igf-1-lr3.html"><span>IGF-1 LR3</span></a></li><li><a class="pill " href="peptid-guide/peg-mgf.html"><span>PEG-MGF</span></a></li><li><a class="pill " href="peptid-guide/follistatin.html"><span>Follistatin</span></a></li></ul>
       </article>
       <article class="card">
         <div class="tag">Teil III · Regeneration</div>
-        <h3>Verletzung und Heilung</h3>
-        <ul class="bits"><li>BPC-157, TB-500</li><li>KPV, LL-37</li><li>Studienlage Mensch gegen Tier</li></ul>
+        <h3><a href="peptid-guide/regeneration.html">Regeneration</a></h3>
+        <ul class="pills"><li><a class="pill " href="peptid-guide/bpc-157.html"><span>BPC-157</span></a></li><li><a class="pill " href="peptid-guide/tb-500.html"><span>TB-500</span></a></li><li><a class="pill " href="peptid-guide/kpv.html"><span>KPV</span></a></li><li><a class="pill " href="peptid-guide/ll-37.html"><span>LL-37</span></a></li></ul>
       </article>
       <article class="card">
-        <div class="tag">Teil IV · Stoffwechsel</div>
-        <h3>Fettabbau</h3>
-        <ul class="bits"><li>Semaglutid, Liraglutid, Tirzepatid, Retatrutid</li><li>Cagrilintid</li><li>HGH-Fragment, AOD-9604</li></ul>
+        <div class="tag">Teil IV · Stoffwechsel · Kapitel 7</div>
+        <h3><a href="peptid-guide/glp-1-und-co.html">GLP-1 und Co.</a></h3>
+        <ul class="pills"><li><a class="pill " href="peptid-guide/semaglutid.html"><span>Semaglutid</span></a></li><li><a class="pill " href="peptid-guide/liraglutid.html"><span>Liraglutid</span></a></li><li><a class="pill " href="peptid-guide/tirzepatid.html"><span>Tirzepatid</span></a></li><li><a class="pill " href="peptid-guide/retatrutid.html"><span>Retatrutid</span></a></li><li><a class="pill " href="peptid-guide/cagrilintid-cagrisema.html"><span>Cagrilintid / CagriSema</span></a></li></ul>
+      </article>
+      <article class="card">
+        <div class="tag">Teil IV · Stoffwechsel · Kapitel 8</div>
+        <h3><a href="peptid-guide/gh-fragmente.html">GH-Fragmente</a></h3>
+        <ul class="pills"><li><a class="pill " href="peptid-guide/hgh-fragment-176-191.html"><span>HGH-Fragment 176-191</span></a></li><li><a class="pill " href="peptid-guide/aod-9604.html"><span>AOD-9604</span></a></li></ul>
       </article>
       <article class="card">
         <div class="tag">Teil V · Hormonachse</div>
-        <h3>Achse und Rückmeldung</h3>
-        <ul class="bits"><li>hCG, Gonadorelin, Kisspeptin</li></ul>
+        <h3><a href="peptid-guide/hormonachse.html">Hormonachse</a></h3>
+        <ul class="pills"><li><a class="pill " href="peptid-guide/hcg.html"><span>hCG</span></a></li><li><a class="pill " href="peptid-guide/gonadorelin.html"><span>Gonadorelin</span></a></li><li><a class="pill " href="peptid-guide/kisspeptin.html"><span>Kisspeptin</span></a></li></ul>
       </article>
       <article class="card">
         <div class="tag">Teil VI · Bräune und Libido</div>
-        <h3>Pigment und Libido</h3>
-        <ul class="bits"><li>Melanotan II, PT-141</li></ul>
+        <h3><a href="peptid-guide/braeune-und-libido.html">Bräune und Libido</a></h3>
+        <ul class="pills"><li><a class="pill " href="peptid-guide/melanotan-ii.html"><span>Melanotan II</span></a></li><li><a class="pill " href="peptid-guide/pt-141.html"><span>PT-141</span></a></li></ul>
       </article>
       <article class="card">
         <div class="tag">Teil VII · Longevity</div>
-        <h3>Alterung und Zellschutz</h3>
-        <ul class="bits"><li>Epitalon, MOTS-c, SS-31</li><li>Humanin, FOXO4-DRI, GHK-Cu</li><li>Thymosin Alpha-1</li></ul>
+        <h3><a href="peptid-guide/longevity.html">Longevity</a></h3>
+        <ul class="pills"><li><a class="pill " href="peptid-guide/epitalon.html"><span>Epitalon</span></a></li><li><a class="pill " href="peptid-guide/mots-c.html"><span>MOTS-c</span></a></li><li><a class="pill " href="peptid-guide/ss-31.html"><span>SS-31</span></a></li><li><a class="pill " href="peptid-guide/humanin.html"><span>Humanin</span></a></li><li><a class="pill " href="peptid-guide/foxo4-dri.html"><span>FOXO4-DRI</span></a></li><li><a class="pill " href="peptid-guide/ghk-cu.html"><span>GHK-Cu</span></a></li><li><a class="pill " href="peptid-guide/thymosin-alpha-1.html"><span>Thymosin Alpha-1</span></a></li></ul>
       </article>
       <article class="card">
         <div class="tag">Teil VIII · Gehirn und Schlaf</div>
-        <h3>Schlaf und Nervensystem</h3>
-        <ul class="bits"><li>Selank, Semax, DSIP, Dihexa</li></ul>
+        <h3><a href="peptid-guide/gehirn-und-schlaf.html">Gehirn und Schlaf</a></h3>
+        <ul class="pills"><li><a class="pill " href="peptid-guide/selank.html"><span>Selank</span></a></li><li><a class="pill " href="peptid-guide/semax.html"><span>Semax</span></a></li><li><a class="pill " href="peptid-guide/dsip.html"><span>DSIP</span></a></li><li><a class="pill " href="peptid-guide/dihexa.html"><span>Dihexa</span></a></li></ul>
       </article>
       <article class="card">
         <div class="tag">Teil IX · Kontrolle</div>
         <h3>Blutbild und Arztgespräch</h3>
-        <ul class="bits"><li>Welche Werte kontrolliert gehören</li><li>Warnzeichen</li><li>Fragen für den Arzt</li></ul>
+        <ul class="pills"><li><a class="pill " href="peptid-guide/blutbild-monitoring.html"><span>Blutbild-Monitoring<small>Welche Werte kontrolliert gehören</small></span></a></li><li><a class="pill " href="peptid-guide/arztgespraech.html"><span>Das Arztgespräch<small>Warnzeichen, Fragen für den Arzt</small></span></a></li></ul>
       </article>
     </div>
 
+    <h2 id="az">Alle Stoffe von A bis Z</h2>
+    <ul class="az"><li><a class="chip" href="peptid-guide/aod-9604.html">AOD-9604</a></li><li><a class="chip" href="peptid-guide/bpc-157.html">BPC-157</a></li><li><a class="chip" href="peptid-guide/cagrilintid-cagrisema.html">Cagrilintid / CagriSema</a></li><li><a class="chip" href="peptid-guide/cjc-1295-mit-dac.html">CJC-1295 mit DAC</a></li><li><a class="chip" href="peptid-guide/cjc-1295-ohne-dac.html">CJC-1295 ohne DAC</a></li><li><a class="chip" href="peptid-guide/dihexa.html">Dihexa</a></li><li><a class="chip" href="peptid-guide/dsip.html">DSIP</a></li><li><a class="chip" href="peptid-guide/epitalon.html">Epitalon</a></li><li><a class="chip" href="peptid-guide/follistatin.html">Follistatin</a></li><li><a class="chip" href="peptid-guide/foxo4-dri.html">FOXO4-DRI</a></li><li><a class="chip" href="peptid-guide/ghk-cu.html">GHK-Cu</a></li><li><a class="chip" href="peptid-guide/ghrp-2.html">GHRP-2</a></li><li><a class="chip" href="peptid-guide/ghrp-6.html">GHRP-6</a></li><li><a class="chip" href="peptid-guide/gonadorelin.html">Gonadorelin</a></li><li><a class="chip" href="peptid-guide/hcg.html">hCG</a></li><li><a class="chip" href="peptid-guide/hexarelin.html">Hexarelin</a></li><li><a class="chip" href="peptid-guide/hgh-somatropin.html">HGH / Somatropin</a></li><li><a class="chip" href="peptid-guide/hgh-fragment-176-191.html">HGH-Fragment 176-191</a></li><li><a class="chip" href="peptid-guide/humanin.html">Humanin</a></li><li><a class="chip" href="peptid-guide/igf-1-lr3.html">IGF-1 LR3</a></li><li><a class="chip" href="peptid-guide/ipamorelin.html">Ipamorelin</a></li><li><a class="chip" href="peptid-guide/kisspeptin.html">Kisspeptin</a></li><li><a class="chip" href="peptid-guide/kpv.html">KPV</a></li><li><a class="chip" href="peptid-guide/liraglutid.html">Liraglutid</a></li><li><a class="chip" href="peptid-guide/ll-37.html">LL-37</a></li><li><a class="chip" href="peptid-guide/melanotan-ii.html">Melanotan II</a></li><li><a class="chip" href="peptid-guide/mk-677.html">MK-677 (Ibutamoren)</a></li><li><a class="chip" href="peptid-guide/mots-c.html">MOTS-c</a></li><li><a class="chip" href="peptid-guide/peg-mgf.html">PEG-MGF</a></li><li><a class="chip" href="peptid-guide/pt-141.html">PT-141</a></li><li><a class="chip" href="peptid-guide/retatrutid.html">Retatrutid</a></li><li><a class="chip" href="peptid-guide/selank.html">Selank</a></li><li><a class="chip" href="peptid-guide/semaglutid.html">Semaglutid</a></li><li><a class="chip" href="peptid-guide/semax.html">Semax</a></li><li><a class="chip" href="peptid-guide/sermorelin.html">Sermorelin</a></li><li><a class="chip" href="peptid-guide/ss-31.html">SS-31</a></li><li><a class="chip" href="peptid-guide/tb-500.html">TB-500</a></li><li><a class="chip" href="peptid-guide/tesamorelin.html">Tesamorelin</a></li><li><a class="chip" href="peptid-guide/thymosin-alpha-1.html">Thymosin Alpha-1</a></li><li><a class="chip" href="peptid-guide/tirzepatid.html">Tirzepatid</a></li></ul>
 
     <section class="adbox">
       <span class="adtag">WERBUNG</span>
