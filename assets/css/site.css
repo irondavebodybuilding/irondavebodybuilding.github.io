@@ -201,3 +201,28 @@ html.promo-open,body.promo-open{overflow:hidden}
 .januar-actions{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:8px;min-width:0;max-width:100%}
 .januar-actions .cta{width:100%;max-width:100%;min-width:0;box-sizing:border-box;white-space:normal}
 @media(min-width:800px){.januar-offer{grid-template-columns:240px 1fr;align-items:center;padding:18px 20px}.januar-photo img{height:420px}.januar-list{grid-template-columns:1fr 1fr}.coach-highlights{grid-template-columns:1fr 1fr}.januar-actions .cta{width:auto}}
+
+/* WEIHNACHTEN-2026 START */
+.xmas-bar{position:relative;z-index:3;display:flex;align-items:center;justify-content:center;gap:12px;margin:0;padding:8px 78px;background:linear-gradient(180deg,#1b2a22,#121c16);color:#f3e7cf;border-bottom:1px solid rgba(218,165,65,0.45);text-align:center;font-size:13px;font-weight:700;letter-spacing:.2px;line-height:1.35;overflow:visible}
+.xmas-bar p{margin:0;max-width:920px}
+.xmas-tree{width:28px;height:38px;flex:none;display:block;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35))}
+.xmas-sprig{position:absolute;top:0;width:86px;height:40px;pointer-events:none}
+.xmas-sprig-left{left:4px}
+.xmas-sprig-right{right:4px;transform:scaleX(-1)}
+.xmas-bar::after{content:"";position:absolute;left:0;right:0;bottom:-11px;height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 36' preserveAspectRatio='none'%3E%3Cpath fill='%23f7fbff' d='M0 8h1200v8c-70 0-110 16-190 12-90-4-130-18-220-8-80 8-130 18-220 8-100-12-150-6-240 4-80 8-140-6-210-2-50 2-90 8-120-2V8z'/%3E%3Cpath fill='%23d5dee8' opacity='.7' d='M0 18c90 10 150-6 240 2 100 8 150 16 250 4 90-10 160-8 250 4 100 14 170 2 260-4 80-6 140 4 200 2v8H0z'/%3E%3C/svg%3E") center/100% 100% no-repeat;pointer-events:none}
+.site-header{box-shadow:inset 0 -1px 0 rgba(218,165,65,0.4),0 14px 28px -18px rgba(218,165,65,0.6)}
+.xmas-snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50;opacity:1}
+.xmas-cap{position:absolute;left:0;right:0;top:0;height:22px;z-index:2;pointer-events:none}
+.xmas-cap svg{display:block;width:100%;height:22px}
+.januar-offer{padding-top:30px}
+@media(min-width:980px){.xmas-bar p{white-space:nowrap}}
+@media(max-width:979px){
+  .xmas-bar{padding:8px 58px;gap:6px}
+  .xmas-sprig{width:52px;height:28px}
+  .xmas-tree{width:20px;height:28px}
+}
+@media(max-width:699px){.xmas-bar{font-size:12px;letter-spacing:0;padding:8px 50px}}
+@media(prefers-reduced-motion:reduce){.xmas-snow{display:none}}
+@media print{.xmas-bar,.xmas-snow,.xmas-cap,.xmas-trees-side{display:none!important}}
+/* WEIHNACHTEN-2026 ENDE */
+
