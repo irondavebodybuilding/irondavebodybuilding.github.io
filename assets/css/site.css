@@ -226,3 +226,5 @@ html.promo-open,body.promo-open{overflow:hidden}
 @media print{.xmas-bar,.xmas-snow,.xmas-cap,.xmas-trees-side{display:none!important}}
 /* WEIHNACHTEN-2026 ENDE */
 
+
+.januar-price{font-size:clamp(38px,5vw,56px);font-weight:900;color:#f5aa5c;line-height:1.1;margin:18px 0 6px}.januar-price span{font-size:15px;font-weight:700;color:#d5dadd}.app-teaser p{max-width:760px;color:#c6cbce}
