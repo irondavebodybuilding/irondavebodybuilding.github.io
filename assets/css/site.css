@@ -206,6 +206,7 @@ html.promo-open,body.promo-open{overflow:hidden}
 .januar-list li{margin:0;padding-left:22px;position:relative;color:#f0f1ef;font-size:15px;line-height:1.35}
 .januar-list li::before{content:"✓";position:absolute;left:0;top:0;color:#ff982f;font-weight:800}
 .januar-seats{font-size:clamp(20px,2.4vw,28px);font-weight:850;letter-spacing:-.4px;color:#f0f1ef}
+.pay-intro{margin:14px 0 4px;color:#f0f1ef}.pay-intro strong{color:#ffb15a}
 .januar-actions{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:8px;min-width:0;max-width:100%}
 .januar-actions .cta{width:100%;max-width:100%;min-width:0;box-sizing:border-box;white-space:normal}
 @media(min-width:800px){.januar-offer{grid-template-columns:240px 1fr;align-items:center;padding:18px 20px}.januar-photo img{height:420px}.januar-list{grid-template-columns:1fr 1fr}.coach-highlights{grid-template-columns:1fr 1fr}.januar-actions .cta{width:auto}}
