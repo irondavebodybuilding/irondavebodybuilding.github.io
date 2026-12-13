@@ -61,6 +61,14 @@
 .merch-teaser{display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
 .merch-teaser>div>p:not(.eyebrow){color:#c6cbce;max-width:560px}
 .merch-teaser-img img{display:block;width:100%;max-width:320px;margin-left:auto;border:1px solid #656d73;border-top:3px solid var(--orange)}
+.category-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px}
+.category-card{display:flex;flex-direction:column;padding:22px;background:#1b2023;border:1px solid #586168;border-top:3px solid var(--orange);text-decoration:none;min-width:0}
+.category-card>span{font-size:10px;color:var(--orange);font-weight:800;letter-spacing:1px;text-transform:uppercase;margin-bottom:12px}
+.category-card h3{font-size:23px;margin-bottom:8px}
+.category-card p{font-size:14px;color:var(--muted);margin:0}
+.category-card>b{font-size:22px;color:var(--orange);align-self:flex-end;margin-top:auto;padding-top:14px}
+.category-card:hover{border-color:var(--orange)}
+.merch-categories{grid-column:1/-1}
 .merch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px}
 .merch-card{border:1px solid #6b747a;border-top:3px solid var(--orange);border-radius:3px;background:linear-gradient(135deg,#2a3034,#1a1d20 65%);overflow:hidden}
 .merch-card img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#101214}
