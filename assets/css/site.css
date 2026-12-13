@@ -73,6 +73,7 @@
 .merch-card{border:1px solid #6b747a;border-top:3px solid var(--orange);border-radius:3px;background:linear-gradient(135deg,#2a3034,#1a1d20 65%);overflow:hidden}
 .merch-card img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#101214}
 .merch-body{padding:24px}
+.merch-colors{color:#c6cbce;font-size:14px;margin:0 0 6px}
 .merch-body h2{font-size:26px;letter-spacing:-.6px;margin-bottom:12px}
 .merch-body .actions{flex-direction:column}
 .merch-body .cta{width:100%}
